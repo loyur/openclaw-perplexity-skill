@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets / runtime credentials
+*.env
+.env*
+perplexity_cookies.json
+*.cookies.json
+cookies.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
